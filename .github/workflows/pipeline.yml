@@ -14,5 +14,4 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Hello
-        run: echo "Running python Code"
-        run: python helloworld.py
+        run: echo "Running python Code" | python helloworld.py
